@@ -1,0 +1,13 @@
+// src/services/exampleService.js — EXAMPLE MODULE.
+// Service = the logic for working with the data (find, add, update, delete).
+// Today it uses an in-memory array; from 4 Feb you will switch to MongoDB here,
+// and the controller and views will not need to change.
+import { examples } from '../models/example.js';
+
+export function getAll() {
+  return examples;
+}
+
+export function getById(id) {
+  return examples.find((item) => item.id === Number(id));
+}
