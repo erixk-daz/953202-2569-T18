@@ -2,16 +2,16 @@
 
 953261 × 953202 Joint Project · Semester 2/2569
 
-- **Team:** T__ (team number from your lecturer, e.g., T03)
+- **Team:** T-18 (team number from your lecturer, e.g., T03)
 - **Sprint board:** paste your GitHub Project link here
 
 ## Team
 
 | Student ID | Name | 953202 Section (701 / 702) | GitHub | Module (owner) |
 |---|---|---|---|---|
-| | | | | Module A: |
-| | | | | Module B: |
-| | | | | Module C: |
+| 692115511| YE ZAW WIN(Neo)| 702 |  NEO-wq-del | Module A: Product Owner + QA |
+| 692115514 | Zwe Satt Aung (Erick) | 702 |  erixk-daz  | Module B: Scrum Master |
+| 692115505 | Kyaw Swar Htun (Owen) | 702 | NagiAoek | Module C: Scrum Master |
 
 ## Run the app
 
